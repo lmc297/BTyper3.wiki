@@ -1,5 +1,3 @@
-## Installation
-
 ### Download and run BTyper3 using source file (macOS and Ubuntu)
 
 1. To run BTyper3, please download and install the following dependencies, if necessary:
